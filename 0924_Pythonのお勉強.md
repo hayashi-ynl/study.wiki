@@ -14,6 +14,8 @@ http://python-xy.github.io/downloads.html
 
 エディタとしてサクラを使用。ちょこちょことpython用環境を設定。
 
+***
+
 とりあえず基本となるサイン波形の表示に成功。
 http://www.maroon.dti.ne.jp/koten-kairo/works/fft/Section_PythonGraph/python_graph2.html
 
@@ -24,3 +26,4 @@ http://matplotlib.org/gallery.html
 http://bicycle1885.hatenablog.com/entry/2014/02/14/023734
 
 http://qiita.com/hausen6/items/b1b54f7325745ae43e47
+
