@@ -50,8 +50,6 @@ http://docs.python.jp/2/tutorial/datastructures.html
 スタックとキューがヒントにならないか思案。結果：今回は不要
 
 # piplotの勉強
-
-***
 http://matplotlib.org/api/pyplot_api.html
 
 公式サイトにはリファレンスがたくさんあるが、クラス名をインデックスに検索可能でクイックチェック。
