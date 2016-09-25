@@ -17,7 +17,7 @@ http://python-xy.github.io/downloads.html
 ***
 
 とりあえず基本となるサイン波形の表示に成功。
-****sin.py
+**sin.py**
 http://www.maroon.dti.ne.jp/koten-kairo/works/fft/Section_PythonGraph/python_graph2.html
 
 最終目標としてはmatplotlibを使ったグラフ化を目指す
