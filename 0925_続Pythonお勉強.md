@@ -45,3 +45,8 @@ http://d.hatena.ne.jp/replication/20140206/1392392403
 
 サクラエディタによる「複数行まとめてコメントアウト」の手法紹介。
 `Alt`+`ﾄﾞﾗｯｸﾞ`でエリアを選択して、`#`でコメントアウト
+
+## x軸にインデックスを付加
+http://matplotlib.org/examples/ticks_and_spines/ticklabels_demo_rotation.html
+
+水戸の平均気温をプロット。サンプルグラフを参考。
