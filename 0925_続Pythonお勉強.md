@@ -51,3 +51,8 @@ http://matplotlib.org/examples/ticks_and_spines/ticklabels_demo_rotation.html
 
 ### MitoTempGraph.py
 水戸の平均気温をプロット。サンプルグラフを参考。
+
+## タイトル付けなど
+http://bicycle1885.hatenablog.com/entry/2014/02/14/023734
+
+細かいグラフ上の表現を参考した。
