@@ -38,4 +38,10 @@ http://docs.python.jp/2/tutorial/datastructures.html
 ## piplotの勉強
 http://matplotlib.org/api/pyplot_api.html
 
-公式サイトにはリファレンスがたくさんあるが、クラス名をインデックスに検索可能でクイックチェック。
+公式サイトにはリファレンスがたくさんあるが、クラス名をインデックスに検索可能。
+
+## 脱線２
+http://d.hatena.ne.jp/replication/20140206/1392392403
+
+サクラエディタによる「複数行まとめてコメントアウト」の手法紹介。
+<Alt>+<ﾄﾞﾗｯｸﾞ>でエリアを選択して、<#>でコメントアウト
