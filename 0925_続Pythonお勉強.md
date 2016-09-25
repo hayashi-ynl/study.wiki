@@ -44,4 +44,4 @@ http://matplotlib.org/api/pyplot_api.html
 http://d.hatena.ne.jp/replication/20140206/1392392403
 
 サクラエディタによる「複数行まとめてコメントアウト」の手法紹介。
-<Alt>+<ﾄﾞﾗｯｸﾞ>でエリアを選択して、<#>でコメントアウト
+`Alt`+`ﾄﾞﾗｯｸﾞ`でエリアを選択して、`#`でコメントアウト
