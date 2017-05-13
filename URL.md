@@ -8,4 +8,10 @@ http://www9.plala.or.jp/sgwr-t/c/sec06-7.html
 http://www9.plala.or.jp/sgwr-t/lib/strcmp.html
 ## fgets c言語
 http://hitorilife.com/fgets.php
+## fopen mode
+http://simd.jugem.jp/?eid=46
+## c言語 fprintf
+http://www.c-tipsref.com/reference/stdio/fprintf.html
+## strcpy
+http://www9.plala.or.jp/sgwr-t/lib/strcpy.html
 ## 
