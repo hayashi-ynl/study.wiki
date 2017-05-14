@@ -16,4 +16,6 @@ http://www.c-tipsref.com/reference/stdio/fprintf.html
 http://www9.plala.or.jp/sgwr-t/lib/strcpy.html
 ## C言語 複数文字列 結合
 http://qiita.com/EqualL2/items/a3a82373eec6db9d274f
+## c言語 文字列 数値 変換
+http://www.t-net.ne.jp/~cyfis/c/stdlib/atoi.html
 ## 
