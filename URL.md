@@ -14,4 +14,6 @@ http://simd.jugem.jp/?eid=46
 http://www.c-tipsref.com/reference/stdio/fprintf.html
 ## strcpy
 http://www9.plala.or.jp/sgwr-t/lib/strcpy.html
+## C言語 複数文字列 結合
+http://qiita.com/EqualL2/items/a3a82373eec6db9d274f
 ## 
