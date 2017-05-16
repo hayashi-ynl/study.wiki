@@ -20,4 +20,10 @@ http://qiita.com/EqualL2/items/a3a82373eec6db9d274f
 http://www.t-net.ne.jp/~cyfis/c/stdlib/atoi.html
 ## c言語 FILE ファイルサイズを調べる
 http://simd.jugem.jp/?eid=57
+## C言語　時間　比較
+http://qiita.com/edo_m18/items/364ffc6713b81c4d1c87
+## C言語　ファイル　コピペ
+http://ppp-lab.sakura.ne.jp/ProgrammingPlacePlus/c/044.html
+## LPCWSTR
+https://oshiete.goo.ne.jp/qa/2236318.html
 ## 
