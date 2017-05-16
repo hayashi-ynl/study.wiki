@@ -28,4 +28,6 @@ http://ppp-lab.sakura.ne.jp/ProgrammingPlacePlus/c/044.html
 https://oshiete.goo.ne.jp/qa/2236318.html
 ## C言語　FindFirstFile
 http://nienie.com/~masapico/api_FindFirstFile.html
+## C言語　CreateDirectory
+http://bituse.info/winapi/28
 ## 
