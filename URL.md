@@ -26,4 +26,6 @@ http://qiita.com/edo_m18/items/364ffc6713b81c4d1c87
 http://ppp-lab.sakura.ne.jp/ProgrammingPlacePlus/c/044.html
 ## LPCWSTR
 https://oshiete.goo.ne.jp/qa/2236318.html
+## C言語　FindFirstFile
+http://nienie.com/~masapico/api_FindFirstFile.html
 ## 
