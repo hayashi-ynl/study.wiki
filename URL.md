@@ -30,4 +30,8 @@ https://oshiete.goo.ne.jp/qa/2236318.html
 http://nienie.com/~masapico/api_FindFirstFile.html
 ## C言語　CreateDirectory
 http://bituse.info/winapi/28
+## windows bat ehco off
+https://www.adminweb.jp/command/bat/index2.html
+## C言語　外部.exe　実行
+http://www.c-tipsref.com/tips/interface/system.html
 ## 
