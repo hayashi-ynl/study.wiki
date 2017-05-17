@@ -36,4 +36,6 @@ https://www.adminweb.jp/command/bat/index2.html
 http://www.c-tipsref.com/tips/interface/system.html
 ## c言語 Visual studio fabs()
 https://msdn.microsoft.com/ja-jp/library/18z15bk0.aspx
+## c言語 配列 クリア
+http://d.hatena.ne.jp/yu_suke1994/20120516/1337171028
 ## 
