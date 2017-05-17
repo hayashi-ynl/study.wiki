@@ -34,4 +34,6 @@ http://bituse.info/winapi/28
 https://www.adminweb.jp/command/bat/index2.html
 ## C言語　外部.exe　実行
 http://www.c-tipsref.com/tips/interface/system.html
+## c言語 Visual studio fabs()
+https://msdn.microsoft.com/ja-jp/library/18z15bk0.aspx
 ## 
