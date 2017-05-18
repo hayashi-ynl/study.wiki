@@ -42,4 +42,8 @@ http://d.hatena.ne.jp/yu_suke1994/20120516/1337171028
 https://blogs.msdn.microsoft.com/japan_platform_sdkwindows_sdk_support_team_blog/2011/12/28/unicode-23/
 ## c言語 カレントディレクトリ 取得
 http://tech.ckme.co.jp/cpp/cpp_currentdir.shtml
+## C言語　コマンドライン　終了するには何か
+http://ujilog.blog.shinobi.jp/c_cpp/%E3%80%90c%E8%A8%80%E8%AA%9E%E3%80%91%E8%A8%88%E7%AE%97%E5%BE%8C%E3%81%AB%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%AB%E7%94%BB%E9%9D%A2%E3%81%8C%E6%B6%88%E3%81%88%E3%81%A6%E3%81%97%E3%81%BE%E3%81%86
+## C言語　system pause
+https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1017531645
 ## 
