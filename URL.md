@@ -38,4 +38,6 @@ http://www.c-tipsref.com/tips/interface/system.html
 https://msdn.microsoft.com/ja-jp/library/18z15bk0.aspx
 ## c言語 配列 クリア
 http://d.hatena.ne.jp/yu_suke1994/20120516/1337171028
+## vs2012 プロジェクト プロパティ 文字セット
+https://blogs.msdn.microsoft.com/japan_platform_sdkwindows_sdk_support_team_blog/2011/12/28/unicode-23/
 ## 
